@@ -1,0 +1,17 @@
+<header>
+        <aside class="menuLateral" [class.menuAberto]="menuEstaAberto">
+            <img src="/img/ford_logo.png" alt="">
+            <a routerLink="/home">Home</a>
+            <a routerLink="/dashboard">Dashboard</a>
+            <a (click)="logout()" class="logout">Logout</a>
+        </aside>
+<div class="overlay" [class.overlayVisivel]="menuEstaAberto" (click) ="toggleMenu()">
+        
+
+        </div>
+
+        <div class="headerImg">
+        <img src="/img/menu-icon.png" alt="menu hamburguer" class="iconeHamburguer" (click) ="toggleMenu()">
+        <img src="/img/icone_usuario.png" alt="icone de usuário" class="iconeUsuario">
+        </div>
+    </header>

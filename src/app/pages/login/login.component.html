@@ -1,0 +1,47 @@
+<main class="main">
+
+    <div class="colunaEsquerda">
+        <img src="img/ranger_login.png" alt="Imagem Ranger">
+    </div>
+
+    <div class="colunaDireita">
+        <div class="divLogo">
+            <img src="img/ford_logo.png" alt="logo da ford">
+        </div>
+
+        <div class="divLogin">
+            <h1>Boas vindas!</h1>
+            <form action="submit">
+
+                <div class="inputDiv">
+                    <img src="/img/icon_user.svg" alt="ícone usuário" class="iconeUsuario">
+                    <input type="email" placeholder=" insira seu e-mail" class="inputEmail" name="nomeUsuario"
+                        [(ngModel)]="nomeUsuario">
+                    <img src="/img/icon_info.svg" alt="ícone info" class="iconeEmail">
+                </div>
+
+
+                <div class="inputDiv">
+                    <img src="/img/icon_lock.svg" alt="ícone cadeado" class="iconeCadeado">
+
+                    <input type="password" placeholder="insira sua senha" class="inputSenha" name="senhaUsuario"
+                        [(ngModel)]="senhaUsuario" [type]="senhaVisivel ? 'text' : 'password'">
+
+                    <img alt="mostrar senha" class="iconeOlho" (click)="senhaVisivelInverte()"
+                        [src]="senhaVisivel ? '/img/olho_aberto.png' : '/img/olho_cortado.png'">
+
+                    <img src="/img/icon_info.svg" alt="ícone info" class="iconeCheckbox">
+                </div>
+
+
+                <div class="divLabelCheckbox">
+                    <label for="">Logar automaticamente</label> <input type="checkbox">
+                </div>
+
+
+                <button (click)="enviarDados()">Enviar</button>
+            </form>
+        </div>
+    </div>
+
+</main>

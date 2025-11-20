@@ -1,0 +1,175 @@
+.main {
+    display: flex;
+    height: 100vh;
+}
+
+.colunaEsquerda {
+    display: flex;
+    align-items: center;
+    width: 50%;
+}
+
+.colunaEsquerda img {
+width: 100%;
+}
+
+.colunaDireita {
+    width: 50%;
+    background-color:#f1f1f1;
+}
+
+
+.divLogo {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.divLogo img {
+    padding: 15px;
+    width: 30%;
+}
+
+h1 {
+    text-align: center;
+    color: #3e39dd;
+}
+
+.divLogin {
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin: 200px auto auto auto;  /*margin auto define uma margem igualitária */
+    align-items: center;
+    gap: 20px;
+    position: relative;
+}
+
+form {
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    width: 100%;
+    
+}
+
+
+
+.inputDiv  input{
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;  /*ajusta o tamanho para o total da div pai */
+    border-radius: 3px;
+    border: solid #ccc;
+     padding-left: 40px;    /*afasta o texto do input */
+    
+    
+}
+
+.inputDiv {
+    position: relative;
+    
+}
+
+
+.iconeUsuario {
+    position: absolute;
+    top: 8px;
+    left: 5px;
+    
+}
+
+.iconeEmail {
+    position: absolute;
+    top: 8px;
+    
+}
+
+
+.iconeCheckbox  {
+    position: absolute; 
+    top: 57px;
+    
+}
+
+.iconeOlho {
+  width: 30px; 
+  height: auto;
+  position: absolute;
+  top: 7px;
+  right: 15px;
+}
+
+.iconeOlhoAberto {
+  width: 30px; 
+  height: auto;
+  position: absolute;
+  top: 7px;
+  right: 15px;
+}
+
+.iconeCadeado {
+    position: absolute;
+    top: 8px;
+    left: 5px;
+}
+
+
+.inputDiv input:focus {
+    border-color: #3e39dd;
+    outline: none;
+}
+
+input[type="checkbox"] {
+    appearance: none;
+    position: relative;
+    width: 40px;
+    height: 20px;
+    background-color: #ccc;
+    border-radius: 10px;
+}
+
+
+.divLabelCheckbox {
+    display: flex;
+    justify-content: flex-end;
+    gap: 70px;
+    
+}
+
+input[type="checkbox"]::before {
+    content: "";
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    transition: left 0.3s;
+    left: 0;
+
+}
+
+input[type="checkbox"]:checked::before {
+    left:20px;
+}
+
+input[type="checkbox"]:checked {
+    background-color: #3e39dd;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    color: #ffff;
+    background-color: #3e39dd;
+    box-shadow: 0px 4px 9px #afaaaa;    /*deslocamento eixo X, deslocamento eixo y, blur da sombra*/
+    transition: 0.5s;
+    border-radius: 3px;
+
+}
+
+button:hover {
+    background-color: #168b55;
+    
+}

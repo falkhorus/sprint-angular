@@ -1,0 +1,147 @@
+
+
+
+
+
+main {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    
+}
+
+h1 {
+    text-align: center;
+    margin: 0;
+    padding: 30px;
+    color: #3f5ee9;
+    
+}
+
+h2 {
+background-color: #eaeaea;
+border-bottom: solid 1px #868686;
+padding: 5px;
+font-size: 18px;
+text-align: center;
+
+}
+
+.card {
+    
+    color: #535353;
+    background-color: #faf9f9;
+    border: solid 2px #ccc;
+    width: 200px;
+    height: 150px;
+    
+}
+
+
+.card p {
+    margin: 0;
+    padding: 15px;
+    font-size: 30px;
+    color: #2f60ff;
+    
+
+    
+}
+
+.card span {
+    color: black;
+}
+
+span {
+    font-size: 15px;
+}
+
+.containerCards {
+    display: flex;
+    gap: 90px;
+    justify-content: center;
+    flex-wrap: wrap;
+    
+    
+}
+
+.divSelectVeiculos {
+    display: flex;
+    justify-content: center; 
+    padding: 30px; 
+}
+
+.selectVeiculos {
+    align-items: center;
+    width: 90%;
+    height: 40px;
+    
+}
+
+
+
+.carroImg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    
+    
+}
+
+.carroImg img {
+    
+    width: 50%;
+    
+
+}
+
+footer {
+    position: fixed;
+    bottom: 0%;
+    width: 100%;
+}
+
+.tabela {
+    width: 100%;
+
+    
+}
+
+
+th {
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    
+    
+}
+.cabecarioTabela {
+    background-color: #19338a;
+    color: #ffffff;
+    
+}
+
+.corpoTabela {
+    background-color: white;
+    
+}
+
+.tabelaLinhaFooter {
+    background-color: #19338a;
+    
+    
+}
+
+@media(max-width: 950px) {
+.carroImg img {
+    
+    width: 100%;
+    margin-bottom: 150px;
+    
+
+}
+
+}

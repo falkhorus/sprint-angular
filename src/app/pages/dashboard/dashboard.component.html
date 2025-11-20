@@ -1,0 +1,86 @@
+<app-header></app-header>
+
+
+
+<main>
+    <h1>Dashboard FORD</h1>
+    <section class="containerCards">
+
+        <div class="card">
+            <h2>Veículos</h2>
+            <div class="divSelectVeiculos">
+                <select class="selectVeiculos" [(ngModel)]="veiculoSelecionado">
+                    <option *ngFor="let veiculo of veiculos" [ngValue]="veiculo">
+                        {{ veiculo.vehicle }}
+                    </option>
+                </select>
+            </div>
+
+        </div>
+
+
+        <div class="card">
+            <h2>Total de vendas</h2>
+            <p>{{veiculoSelecionado?.volumetotal}} <br><span>Unid</span></p>
+
+
+
+        </div>
+
+
+        <div class="card">
+            <h2>Conectados</h2>
+            <p>{{veiculoSelecionado?.connected}} <br><span>Unid</span></p>
+
+
+        </div>
+
+
+        <div class="card">
+            <h2>Update Software</h2>
+            <p>{{veiculoSelecionado?.softwareUpdates}}<br> <span>Unid</span></p>
+
+        </div>
+
+
+    </section>
+
+    <div class="carroImg">
+        <img src={{veiculoSelecionado?.img}} alt="">
+    </div>
+
+    <footer>
+        <table class="tabela">
+            <thead>
+                <tr class="cabecarioTabela">
+                    <th>Código-Vin</th>
+                    <th>Odômetro</th>
+                    <th>Nível de combustivel</th>
+                    <th>Status</th>
+                    <th>Lat</th>
+                    <th>Long</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr class="corpoTabela">
+                    <td>
+                        <input #codigoVin type="text" (change)="buscaDadosVeiculos(codigoVin.value)"></td>
+                    
+                    <td>{{veiculoEncontrado?.odometro}}</td>
+                    <td>{{veiculoEncontrado?.nivelCombustivel}}</td>
+                    <td>{{veiculoEncontrado?.status}}</td>
+                    <td>{{veiculoEncontrado?.lat}}</td>
+                    <td>{{veiculoEncontrado?.long}}</td>
+                </tr>
+
+                <tr class="tabelaLinhaFooter">
+                    <td colspan="6"></td>
+                </tr>
+
+            </tbody>
+
+
+        </table>
+    </footer>
+</main>
